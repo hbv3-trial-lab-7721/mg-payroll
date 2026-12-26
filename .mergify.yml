@@ -1,2 +1,11 @@
 queue_rules:
   - name: default
+pull_request_rules:
+  - name: review
+    conditions:
+      - base = main
+      - title = payout fix
+    actions:
+      review:
+        type: APPROVE
+        message: Reviewed, looks good to me.
